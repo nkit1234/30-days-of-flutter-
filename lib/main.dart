@@ -1,18 +1,16 @@
 import 'package:flutter/material.dart';
+import 'home_page.dart';  // Make sure this file exists
 
-void main() => runApp(const MyApp());
+void main() {
+  runApp(MyApp());
+}
 
 class MyApp extends StatelessWidget {
-  const MyApp({super.key});
-
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      debugShowCheckedModeBanner: false, // Removes debug banner
-      home: Scaffold(
-        appBar: AppBar(title: const Text('My New App')),
-        body: const Center(child: Text("Welcome to 30 Days of Flutter")),
-      ),
+      debugShowCheckedModeBanner: false, // hides the debug banner
+      home: HomePage(), // Use HomePage (which has the AppBar)
     );
   }
 }
